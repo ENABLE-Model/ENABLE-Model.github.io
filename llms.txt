@@ -20,10 +20,10 @@ Disabled people use assistive technologies in everyday life to read, communicate
 ## Start here
 
 - [Understand the ENABLE Model](https://enablemodel.com/docs/intro). Readers can use the introduction to learn how the model groups people and actions after a plain-language example.
-- [Record one access problem](https://enablemodel.com/docs/how-to-wield-the-enable-model). Readers can enter one incident into the guided form and receive a positionality note plus six sentences that name the people, actions, consequences, and repair.
+- [How to wield the ENABLE Model](https://enablemodel.com/docs/how-to-wield-the-enable-model). Readers can enter one incident into the guided form and receive a positionality note plus six sentences that name the people, actions, consequences, and repair.
 - [Review ten builder-side accessibility interventions](https://enablemodel.com/docs/builder-side) that people, teams, and institutions with control should perform.
 - [Review ten navigator-side accessibility compensations](https://enablemodel.com/docs/navigator-side) that barriers force disabled people to perform.
-- [Search cited cases](https://enablemodel.com/docs/manifestations) about named people, teams, organizations, institutions, tools, and campaigns.
+- [Browse cited cases](https://enablemodel.com/docs/manifestations) about named people, teams, organizations, institutions, tools, and campaigns.
 - [Check the publication status or contribute](https://enablemodel.com/docs/status-and-contributing).
 
 ## Project context
