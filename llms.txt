@@ -30,3 +30,8 @@ Disabled people use assistive technologies in everyday life to read, communicate
 
 - Readers can use [About the project](https://enablemodel.com/about) to learn the model's purpose, scope, origin, writer position, limits, and editorial method.
 - Contributors can use [Status and contributing](https://enablemodel.com/docs/status-and-contributing) to learn how to support a new cited case with sources.
+
+## License and credit
+
+- Content on enablemodel.com is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) unless otherwise noted. Blog posts (enablemodel.com/blog) are all rights reserved. Quotations from cited sources, third-party images, and the ENABLE name and mark are also excluded.
+- Credit requested by the licensor: Lawrence Weru, The ENABLE Model, enablemodel.com, with the address of the page used. [License and reuse terms](https://enablemodel.com/about#license-and-reuse).
