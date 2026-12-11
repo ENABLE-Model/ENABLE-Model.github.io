@@ -11,7 +11,7 @@ The ENABLE Model is a living manifesto, a narrative-based media intervention, an
 - People using ENABLE call an act of care that a builder should perform to prevent or repair a barrier a **builder-side accessibility intervention**.
 - People using ENABLE call each compelled next action a **navigator-side accessibility compensation**. Compensation does not mean that the person can overcome the barrier. A navigator cannot skip compensation as a whole. Different barriers may compel different compensations, and a navigator may combine or repeat them.
 - Laws, shared cultural expectations, political choices, and economic conditions can make access more likely, preserve an access problem, or remove access. People using ENABLE call these influences **forces**.
-- People using ENABLE call a specific, named arrangement involving people, teams, organizations, institutions, tools, policies, or campaigns a **manifestation**. A manifestation can exist without a technical system or tool. Contributors name which people, teams, organizations, or institutions perform, omit, require, or respond to access-related actions. A **manifestation record** is the cited case file that documents the arrangement.
+- People using ENABLE call a specific, named arrangement involving people, teams, organizations, institutions, tools, policies, or campaigns a **manifestation**. A manifestation can exist without a technical system or tool. Contributors name which people, teams, organizations, or institutions perform, omit, require, or respond to access-related actions. A **manifestation record** is the cited case file that documents the arrangement. *The ENABLE Model Casebook* publishes these records as case studies, each with a volume (its first year of publication, with 2025 as volume 1) and a permanent manifestation number.
 
 People may occupy different roles in different arrangements. A disabled developer may build one product and later navigate an inaccessible service that another organization controls.
 
@@ -34,4 +34,4 @@ Disabled people use assistive technologies in everyday life to read, communicate
 ## License and credit
 
 - Content on enablemodel.com is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) unless otherwise noted. Blog posts (enablemodel.com/blog) are all rights reserved. Quotations from cited sources, third-party images, and the ENABLE name and mark are also excluded.
-- Credit requested by the licensor: Lawrence Weru, The ENABLE Model, enablemodel.com, with the address of the page used. [License and reuse terms](https://enablemodel.com/about#license-and-reuse).
+- Credit requested by the licensor: Lawrence Weru, The ENABLE Model, enablemodel.com, with the address of the page used. For a case study: Lawrence Weru, "<title>," The ENABLE Model Casebook, with its address. [License and reuse terms](https://enablemodel.com/about#license-and-reuse).
