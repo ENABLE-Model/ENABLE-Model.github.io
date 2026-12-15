@@ -29,7 +29,7 @@ Disabled people use assistive technologies in everyday life to read, communicate
 ## Project context
 
 - Readers can use [About the project](https://enablemodel.com/about) to learn the model's purpose, scope, origin, writer position, limits, and editorial method.
-- Contributors can use [Status and contributing](https://enablemodel.com/docs/status-and-contributing) to learn how to support a new cited case with sources.
+- [Checking quotations and paraphrases](https://enablemodel.com/docs/status-and-contributing#checking-quotations-and-paraphrases) gives case contributors the rules for exact quotations, independently worded paraphrases and numbered footnotes, with links to both APA Style guides.
 
 ## License and credit
 
